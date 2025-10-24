@@ -50,7 +50,7 @@ while gameon==True :
         ball.sety(-260)
         ball.bounce_paddle()
 
-    elif len(bl1)==0 and len(bl2)==0 and len(bl3)==0 :
+    elif len(b1.block)==0 and len(b2.block)==0 and len(b3.block)==0 :
         over = Turtle()
         over.ht()
         over.color("red")
