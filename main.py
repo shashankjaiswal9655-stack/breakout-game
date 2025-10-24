@@ -54,6 +54,7 @@ while gameon==True :
         over = Turtle()
         over.ht()
         over.color("red")
+        over.goto(-200, 0)
         over.write("YOU WIN", font=("Lato", 90, "bold"))
 
     for bl1 in b1.block :
